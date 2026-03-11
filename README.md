@@ -96,6 +96,7 @@ This demonstrates how **NLP can extract meaningful insights from unstructured te
 ---
 
 ## 📂 Project Structure
+
 movie-review-sentiment-analysis-nlp
 │
 ├── Text_Classification_Project.ipynb
